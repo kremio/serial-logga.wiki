@@ -1,0 +1,4 @@
+- [ ] Allow to specify custom pattern to extract data from serial input
+- [ ] Allow to specify custom format for the log lines
+- [ ] Allow to save/load settings
+- [ ] Allow to output to stdout only
